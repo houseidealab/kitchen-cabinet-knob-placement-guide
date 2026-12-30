@@ -44,7 +44,7 @@ For a room-by-room walkthrough with photos and examples, see the full guide on [
 ## Continue exploring
 
 - [Previous: adjusting kitchen cabinet doors](https://www.goodreads.com/user_status/show/1386918800)
-- [Next: decorating above kitchen cabinets](https://houseidealab.itch.io/room-dimension-calculator)
+- [Next: decorating above kitchen cabinets](https://houseidealab.itch.io/room-dimension-calculator/devlog/1938866/measuring-the-space-above-kitchen-cabinets-before-you-decorate)
 - Earlier in the series: [kitchen decor collections and practical guides](https://houseidealab.wordpress.com/2026/12/29/houseidealab-kitchen-decor-collections-and-practical-guides/)
 - Also from this series: [kitchen cabinet notes on our wiki](https://houseidealab.wikidot.com/blog:69)
 - Find our photo collections in the [HouseIdeaLab photo inbox on PBase](https://pbase.com/houseidealab/inbox)
