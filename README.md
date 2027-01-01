@@ -49,3 +49,5 @@ For a room-by-room walkthrough with photos and examples, see the full guide on [
 - Also from this series: [kitchen cabinet notes on our wiki](https://houseidealab.wikidot.com/blog:69)
 - Find our photo collections in the [HouseIdeaLab photo inbox on PBase](https://pbase.com/houseidealab/inbox)
 - See room photography on [our 500px profile](https://500px.com/p/houseidealab)
+
+- For measuring the room first, try [Room Dimension Calculator on Firefox Add-ons](https://addons.mozilla.org/addon/room-dimension-calculator/)
